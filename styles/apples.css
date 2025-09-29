@@ -1,0 +1,8 @@
+
+#header{ background:#FF4444; }
+.highlight{ color:#FF4444; }
+
+#content_container ul a {        
+  color: #0066cc !important;
+  text-decoration: underline !important;
+}
